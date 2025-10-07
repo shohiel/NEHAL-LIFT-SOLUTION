@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Nehal Elevation Solution - Lift Services",
+  "description": "A comprehensive web application for lift installation, maintenance, and repair services, featuring an AI-powered problem diagnoser to assist users with their lift issues.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
